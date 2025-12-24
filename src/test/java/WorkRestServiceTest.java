@@ -16,6 +16,6 @@ public class WorkRestServiceTest {
 
         int expected = 4;
 
-        Assertions.assertEquals( expected, actual);
+        Assertions.assertEquals(expected, actual);
     }
 }

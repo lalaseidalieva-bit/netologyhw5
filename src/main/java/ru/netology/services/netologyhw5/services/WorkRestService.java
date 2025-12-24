@@ -1,7 +1,7 @@
 package ru.netology.services.netologyhw5.services;
 
 public class WorkRestService {
-    public int calculate(int income, int expenses,  int threshold) {
+    public int calculate(int income, int expenses, int threshold) {
         int count = 0;
         int money = 0;
         for (int month = 0; month < 12; month++) {
